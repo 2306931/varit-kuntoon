@@ -5,3 +5,42 @@
 /* v2 image analysis */
 .photo-stage{position:relative;overflow:hidden;line-height:0}.photo-stage canvas{display:block;width:100%;height:auto;max-height:none;object-fit:contain}.photo-stage #cropOverlay{position:absolute;border:2px solid white;box-shadow:0 0 0 1000px #0006;pointer-events:none}.photo-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.photo-actions button{flex:1;min-width:105px}#cropSliders{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}#cropSliders label{display:grid;gap:4px}#cropSliders input{width:100%;accent-color:#557661}.overall{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.overall strong{font-size:30px}.overall h3{margin:4px 0}.area-bar{display:flex;height:13px;border-radius:8px;overflow:hidden;margin-bottom:15px}.result-color{display:flex;align-items:center;text-align:left;width:100%;gap:10px;padding:10px;border:1px solid transparent;background:transparent;border-radius:12px;color:inherit;cursor:pointer;margin:3px 0}.result-color.chosen{border-color:#72917b;background:#eef2eb}.result-swatch{width:42px;height:42px;flex-shrink:0;border-radius:8px;border:1px solid #0001}.result-info{flex:1;min-width:0;display:grid;gap:4px}.result-info small{font-size:11px;color:#59665f}.score-track{height:5px;background:#dfe4dd;border-radius:5px;overflow:hidden;display:block}.score-track i{height:100%;display:block;border-radius:5px}.compare-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compare-pair span{display:block;height:65px;border-radius:9px;border:1px solid #0001}.compare-pair small{display:block;margin-top:5px;font-size:11px}.color-wheel{display:block;width:100%;max-width:330px;margin:12px auto}.axis{margin:18px 0}.axis strong,.axis small{display:block}.axis small{color:#657168;margin:4px 0 10px}.axis-track{height:12px;position:relative;border-radius:6px;background:linear-gradient(90deg,#aaa,#589578,#00b66b)}.axis-track.light-axis{background:linear-gradient(90deg,#151515,#888,#fafafa);border:1px solid #ccc}.axis-track i,.axis-track em{position:absolute;top:50%;width:13px;height:13px;transform:translate(-50%,-50%);border:2px solid white;background:#222;border-radius:50%;box-shadow:0 0 0 1px #222}.axis-track em{border-radius:1px;background:white;border-color:#222;transform:translate(-50%,-50%) rotate(45deg)}.axis-labels{display:flex;justify-content:space-between;font-size:11px;margin-top:7px}.axis-key{font-size:12px;color:#59665f}.temperature-note{padding:12px;background:#f2f1eb;border-radius:10px;font-size:13px}.season-ranking{margin:20px 0}.season-ranking summary{cursor:pointer;font-weight:650}.rank-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #ddd;font-size:13px}#colorInspector{border-top:1px solid #ddd;margin-top:18px;padding-top:14px}#cameraInput{display:none!important}.upload-box label{cursor:pointer}.upload-box .outline-btn{margin-top:5px}
 .calibration-card{text-align:left;border:1px solid var(--line);border-radius:12px;padding:15px;margin:15px 0;background:#f4f6f1;display:grid;gap:10px}.calibration-card h3,.calibration-card p{margin:0}.calibration-card p{font-size:13px}.calibration-card select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;background:white;padding:8px;font-size:16px}.cal-buttons{display:flex;flex-wrap:wrap;gap:8px}.cal-buttons button{flex:1}#calSwatches{display:flex;gap:12px;align-items:center}#calSwatches span:not(:nth-child(2)){width:60px;height:40px;border:1px solid #999;border-radius:6px}#calStatus{font-weight:650}.upload-box button{width:min(100%,280px);min-height:48px}.camera-card,.analysis-card{min-width:0}.primary-btn,.outline-btn{white-space:normal}.upload-box{height:auto;min-height:230px}.camera-card input[type=file]{position:absolute;width:1px;height:1px;opacity:0;display:block!important;pointer-events:none}.camera-card input[hidden]{display:none!important}@media(max-width:750px){.hero{display:none}.topbar{height:56px}.tabs{margin:0 0 20px;position:sticky;top:0;z-index:5;background:var(--bg,#f6f3ef)}.tab{min-height:48px}.camera-card,.analysis-card{padding:14px}.camera-layout{gap:12px}.camera-card button{min-height:44px}.camera-card select,.analysis-card select{font-size:16px}.camera-card .upload-box{min-height:200px}.camera-card .upload-icon{display:none}.intro{margin-bottom:14px}.photo-actions button{min-width:90px}.toast{max-width:90vw;white-space:normal}}
+
+/* Sävy 4 */
+:root{--bg:#fff;--surface:#fff;--ink:#282940;--muted:#606078;--line:#e6e5f1;--accent:#6552a0;--accent-deep:#53428a;--soft:#efedfc}
+.brandmark,.brand-dot{color:#9574d3}.topbar-side{color:#666381}
+.topbar:after{content:"";width:94px;height:20px;border-radius:20px;background:linear-gradient(90deg,#d9cef9 25%,#ffd6db 25% 50%,#ffe8b5 50% 75%,#c2eee2 75%)}
+.topbar-side{margin-left:auto;margin-right:20px}
+.hero{min-height:230px;padding:24px 0}.hero h1{font-size:clamp(38px,4vw,55px)}.hero-art{transform:scale(.75);top:-48px}
+.orb-a{background:#c9f3e7}.orb-b{background:#ffd3d7}.orb-c{background:#cfc5ff}.orb-d{background:#ffe5a7}
+.tabs{background:white;padding:7px 0;gap:4px}
+.tab,.tab.active{border:0;border-radius:40px}.tab.active,.result-color.chosen{background:#eee9ff;color:#493b7d;border-color:#c4b8fa}
+.primary-btn:hover{background:#725cb2}.outline-btn{border-color:#d6d1ed;background:white}
+.camera-layout{align-items:start}.camera-card,.analysis-card,.guide-card{box-shadow:0 10px 35px #493b7d0b}
+.upload-box{background:radial-gradient(circle at 5% 90%,#ceefe8,transparent 45%),radial-gradient(circle at 95% 10%,#ffded9,transparent 46%),#f4f1ff;border:0;border-radius:17px}
+.upload-icon,.guide-symbol{color:#6552a0}.focus-section,.guide-card:nth-child(2),.tip-card{background:#e8f8f4;border-color:#bcdfd9}
+.guide-card:first-child,.temperature-note{background:#fff1ea}.guide-card:last-child,.calibration-card,.empty-circle{background:#f4f1ff}
+.season-card:nth-child(1){background:#fff7e6}.season-card:nth-child(2){background:#edf7ff}.season-card:nth-child(3){background:#fff0ea}.season-card:nth-child(4){background:#f1eeff}
+.swatch-code{color:#55546a}.settings{padding:14px 0;margin:8px 0;text-align:left;border-block:1px solid var(--line);font-size:14px}
+.settings summary{cursor:pointer;color:var(--accent-deep);font-weight:650}.settings label{display:grid;grid-template-columns:65px 1fr;padding:10px 0}
+#pins{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;pointer-events:auto;touch-action:none;transform:translate(-50%,-50%);border:4px solid white;box-shadow:0 0 0 2px #27223d,0 3px 8px #0004;background:var(--sample);width:32px;height:32px;min-height:0!important;border-radius:50%;font:bold 14px system-ui;color:white;text-shadow:0 0 3px black,0 1px 3px black;padding:0}
+.pin.current{box-shadow:0 0 0 3px #7140e0,0 0 0 5px white;z-index:2}
+.photo-stage #zoomPin{position:absolute;top:6px;z-index:4;width:100px;border:3px solid white;border-radius:50%;pointer-events:none}
+#pinBar,.switcher,#quiz{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}
+#pinBar button,.switcher button:not([class]){width:44px;height:44px;border-radius:50%;background:white;border:4px solid var(--soft);color:var(--ink);font-weight:700}
+#pinBar .current{outline:2px solid #7356bd}
+.studio-layout{display:grid;grid-template-columns:1fr 1fr;gap:36px;font-size:14px}
+.studio-layout h3{margin:18px 0 6px}.portrait{position:relative;max-width:380px;margin:0 auto 15px}
+#face{width:100%;display:block;border-radius:24px;touch-action:pan-y}
+#placeholder{position:absolute;top:48%;width:100%;text-align:center;pointer-events:none}
+.switcher select{font-size:16px;border:0;background:#f4f1ff;color:var(--ink);border-radius:16px;padding:8px;max-width:60%}
+#compareName,.studio-layout>div:first-child>p{text-align:center;color:var(--muted)}
+#quiz{margin:12px 0;background:#fff2eb;border-radius:16px;padding:12px}#quiz:empty{display:none}
+#quiz p{margin:0;width:100%}
+@media(max-width:750px){
+.tab{padding:10px 3px;font-size:12px;white-space:nowrap}.tab span{display:none}
+.studio-layout{grid-template-columns:1fr;gap:0}.portrait{max-width:min(100%,36vh)}
+.camera-card,.analysis-card{padding:11px}.photo-actions button{font-size:12px;padding:9px}
+#quiz button{padding:11px 6px}.studio-layout .switcher button{padding-inline:10px}
+}
