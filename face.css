@@ -1,0 +1,14 @@
+#kasvot{margin-bottom:35px;--plum:#534874}
+.fcols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.fcols>div{min-width:0;background:#f6f7fc;padding:20px;border-radius:22px}
+.fcols>div+div{background:#fff6f1}
+#fstart{text-align:center}#kasvot h3{margin:14px 0 5px}#kasvot h2{margin:8px 0}
+#kasvot p,#fmsg{font-size:14px;color:#535569;line-height:1.55;margin:9px 0 14px}
+#kasvot button,#kasvot select{border:1px solid #dbdaea;border-radius:12px;background:white;color:var(--plum);min-height:44px;font-weight:600;font-size:14px;padding:9px}
+#kasvot button.primary-btn,#kasvot button[aria-pressed=true]{background:var(--plum);color:white}
+#kasvot label{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:8px;margin:12px 0;flex-wrap:wrap}
+#kasvot select{max-width:100%}#kasvot input{accent-color:var(--plum)}#kasvot input[type=range]{width:55%}
+.frow{display:flex;gap:7px;margin:12px 0;flex-wrap:wrap}.frow button{flex:auto}
+#fstage{position:relative;margin:auto;max-width:100%}#fstage>*{display:block;width:100%;border-radius:14px}#fmarks{position:absolute;inset:0;height:100%}
+#fmarks circle{touch-action:none;cursor:grab}#fgo{width:100%}#fout{scroll-margin-top:82px}#ftips article{border-top:1px solid #e8dbd4;padding-top:1px}#finfo label{justify-content:start}#fmsg{font-weight:600}#ferror{color:#932f44!important}
+@media(max-width:750px){.fcols{grid-template-columns:1fr}.fcols>div{padding:14px}.tabs .tab{flex:auto;padding:10px 1px;font-size:clamp(10px,3vw,13px)}.tabs .tab span{display:none}.tabs{gap:2px}}

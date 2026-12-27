@@ -10,13 +10,15 @@
   <script defer src="app.js"></script>
   <script defer src="analysis.js?v=41"></script>
   <script defer src="calibration.js"></script>
-<script defer src="studio.js"></script></head>
+<script defer src="studio.js"></script>
+<link rel="stylesheet" href="face.css?v=5"/>
+<script defer src="face.js?v=5"></script></head>
 <body>
   <div class="app-shell">
     <header class="topbar"><a class="brand" href="#kamera" aria-label="Sävy etusivu"><span class="brandmark">✳</span> sävy<span class="brand-dot">.</span></a><span class="topbar-side">OMA VÄRIMAAILMASI</span></header>
     <main>
       <section class="hero"><div class="hero-copy"><span class="eyebrow">VÄRIANALYYSI • PALETTIKIRJASTO</span><h1>Löydä värit,<br/><em>joissa loistat.</em></h1><p>Tutustu vuodenaikojen sävyihin, poimi omat suosikkisi ja tarkista vaatteesi väri kameralla.</p></div><div class="hero-art" aria-hidden="true"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div><div class="orb orb-d"></div></div></section>
-      <nav class="tabs" aria-label="Sovelluksen osiot"><button class="tab active" data-tab="kamera" aria-selected="true"><span>◎</span> Kamera</button><button class="tab" data-tab="studio">Oma sävy</button><button class="tab" data-tab="paletit" aria-selected="false"><span>◫</span> Paletit</button><button class="tab" data-tab="opas" aria-selected="false"><span>ⓘ</span> Opas</button></nav>
+      <nav class="tabs" aria-label="Sovelluksen osiot"><button class="tab active" data-tab="kamera" aria-selected="true"><span>◎</span> Kamera</button><button class="tab" data-tab="kasvot" aria-selected="false">Kasvot</button><button class="tab" data-tab="studio">Oma sävy</button><button class="tab" data-tab="paletit" aria-selected="false"><span>◫</span> Paletit</button><button class="tab" data-tab="opas" aria-selected="false"><span>ⓘ</span> Opas</button></nav>
       <section id="paletit" class="panel" aria-label="Väripaletit">
         <div class="section-heading"><div><span class="eyebrow">01 / VALITSE VÄRITYYPPI</span><h2>Sinun vuodenaikasi</h2></div><p>Valitse päävuodenaika ja halutessasi tarkempi alatyyppi.</p></div>
         <div class="seasons" id="seasonButtons" role="group" aria-label="Vuodenaika"></div>
@@ -60,7 +62,32 @@
 <button class="outline-btn" id="useFace">Käytä valittua tyyppiä paleteissa</button>
 </div></div></section>
 <section id="opas" class="panel" aria-label="Väriopas"><div class="section-heading"><div><span class="eyebrow">PIENI VÄRIOPAS</span><h2>Miten värianalyysi toimii?</h2></div></div><p class="intro">Vuodenaikavärianalyysi ryhmittelee värimaailmoja lämpötilan, tummuusasteen ja kirkkauden mukaan. Se on pukeutumisen apuväline, ei luonnontieteellinen luokitus.</p><div class="guide-grid"><article class="guide-card"><span class="guide-symbol">◐</span><h3>Lämpötila</h3><p>Lämpimät sävyt taittuvat esimerkiksi keltaiseen ja kultaan, viileät siniseen tai ruusuiseen.</p></article><article class="guide-card"><span class="guide-symbol">◑</span><h3>Vaaleus</h3><p>Väri voi olla hyvin vaalea, keskitumma tai syvä ja tumma.</p></article><article class="guide-card"><span class="guide-symbol">✳</span><h3>Kirkkaus</h3><p>Väri voi olla puhdas ja intensiivinen tai harmaaseen taittava, pehmeä ja murrettu.</p></article></div><div class="guide-block"><h3>Neljä päävuodenaikaa</h3><div class="guide-seasons"><p><strong>Kevät</strong> — lämmin, valoisa, kirkas.</p><p><strong>Kesä</strong> — viileä, pehmeä, usein vaalea tai keskitumma.</p><p><strong>Syksy</strong> — lämmin, murrettu, maanläheinen.</p><p><strong>Talvi</strong> — viileä, selkeä, kontrastinen.</p></div></div><div class="guide-block"><h3>4, 12 vai 16 tyyppiä?</h3><p>Neljän vuodenajan malli on yleisluokitus. 12-tyypin malli erottaa jokaisesta vuodenajasta kolme alaryhmää. 16-tyypin mallista on useita keskenään erilaisia versioita, joten niiden paletit eivät ole yksiselitteisesti siirrettävissä toisiinsa.</p><p><strong>Palettien luonne:</strong> sovelluksen sävyt ovat väriominaisuuksiin perustuvia, ohjelmallisesti rakennettuja esimerkkipaletteja. Niitä ei ole sertifioitu tai yksilöllisesti kalibroitu värianalyytikon värikartoiksi.</p></div></section>
-    </main><footer><span>✳ sävy.</span><span>Värit ovat suuntaa antavia — oma tyyli on sinun.</span></footer>
+    <section id="kasvot" class="panel">
+<div class="section-heading"><div><span class="eyebrow">OMA TYYLI</span><h2>Kasvot ja kehykset</h2></div></div>
+<div class="fcols"><div>
+<div id="fstart"><svg viewBox="0 0 240 173" width="207" aria-hidden="true"><circle cx="120" cy="87" r="82" fill="#e1edfa"/><path d="M66 70Q63 10 120 12Q180 13 174 70L171 100Q155 153 120 158Q81 150 69 100Z" fill="#fff6ec" stroke="#42445b" stroke-width="2"/><path d="M67 71Q44 19 96 11Q148 -7 174 30Q186 48 174 70Q164 41 144 37Q120 56 77 51Z" fill="#505477"/><g stroke="#484159" fill="none" stroke-width="3"><rect x="76" y="71" width="38" height="28" rx="12"/><rect x="126" y="71" width="38" height="28" rx="12"/><path d="M114 81Q120 76 126 81M107 126Q120 134 133 126"/></g><path d="M69 62H171M65 100H175M87 136H153" stroke="#8e7193" stroke-dasharray="3 4"/><g fill="#99668d"><circle cx="69" cy="62" r="4"/><circle cx="171" cy="62" r="4"/><circle cx="65" cy="100" r="4"/><circle cx="175" cy="100" r="4"/><circle cx="87" cy="136" r="4"/><circle cx="153" cy="136" r="4"/></g></svg>
+<h3>Kuvaa suoraan edestä</h3><p>Pidä kamera silmien tasolla noin metrin päässä. Nosta hiukset otsalta, riisu lasit ja rentouta leuka. Rajaa kuvaan yhdet kasvot.</p></div>
+<div id="fwork" hidden>
+<div id="fstage"><canvas id="fphoto"></canvas><svg id="fmarks"></svg></div>
+<div id="fmsg" role="status"></div>
+<div id="fedit"><p>Vedä pisteet hiusrajaan, leuankärkeen sekä otsan, poskipäiden ja leukakulmien reunoille. Seuraa ihon ääriviivaa parran alta.</p>
+<button id="fauto">Hae pisteet uudelleen</button>
+<label>Leukalinja<select id="fjaw"><option value="0">En ole varma</option><option value="1">Kulmikas</option><option value="-1">Pyöristetty</option></select></label>
+<button class="primary-btn" id="fgo">Näytä tyylivinkit</button></div>
+<div id="ftry" hidden><label>Kokeile muotoa<select id="fshape"><option>Pyöristetty suorakaide</option><option>Soikea</option><option>Pyöreä</option><option>Kissansilmä</option><option>Ei kehyksiä</option></select></label>
+<label>Leveys<input id="fsize" type="range" min="65" max="130" value="98"></label><label>Korkeus kuvassa<input id="fheight" type="range" min="-22" max="22" value="0"></label>
+<label>Kehyksen väri<input type="color" id="fcolor" value="#39334a"></label>
+<p>Luonnos näyttää muodon. Tarkista istuvuus, nenäsilta ja sangan pituus sovittaessa.</p><button id="fback">Korjaa pisteitä</button></div></div>
+<div class="frow"><button id="fsnap" class="primary-btn">Ota kasvokuva</button><button id="ffile">Valitse kuva</button></div>
+<input type="file" id="fcam" accept="image/*" capture="user"><input type="file" id="fgallery" accept="image/*">
+<button id="fclear" hidden>Poista kuva</button>
+<p id="ferror" role="alert"></p>
+</div><div>
+<div id="finfo"><h3>Miten arvio syntyy?</h3><p>Sävy vertaa kasvojen pituutta otsan, poskien ja leuan leveyteen. Saat kaksi lähintä muotoa ja voit valita, kumman vinkkejä kokeilet.</p><label><input id="fnet" type="checkbox" checked> Etsi pisteet automaattisesti</label><p>Automaattihaku lataa MediaPipe-mallin ja ohjelmakoodin verkosta (Google ja jsDelivr). Kuva käsitellään selaimessa. Poista valinta, jos haluat asettaa pisteet itse ilman verkkolatauksia.</p></div>
+<div id="fout" hidden><span class="eyebrow">SUUNTAA ANTAVA ARVIO</span><h2 id="ftitle"></h2><p id="fwhy"></p><div id="fpair" class="frow"></div>
+<label>Tyylivinkit<select id="fstyle"><option>Kaikki</option><option>Miesten tyylit</option><option>Naisten tyylit</option></select></label><div id="ftips"></div><p>Muodot ovat suuntaa antavia tyylikategorioita. Kuvakulma, ilme ja pisteiden sijainti vaikuttavat arvioon. Kokeile toista kuvaa, jos tulos yllättää.</p></div>
+</div></div></section>
+</main><footer><span>✳ sävy.</span><span>Värit ovat suuntaa antavia — oma tyyli on sinun.</span></footer>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
